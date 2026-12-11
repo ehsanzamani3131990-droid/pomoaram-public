@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "tapsellEnabled": true,
+  "sponsorEnabled": true,
+  "refreshIntervalMinutes": 15,
+  "campaigns": [
+    {
+      "id": "atelieh_online_noor_01",
+      "enabled": true,
+      "titleFa": "آتلیه آنلاین نور",
+      "titleEn": "Noor Online Studio",
+      "subtitleFa": "احیای عکس قدیمی، پرتره و ادیت حرفه‌ای با کیفیت آتلیه‌ای",
+      "subtitleEn": "Professional photo restoration & studio editing",
+      "ctaLabelFa": "عضویت در ایتا",
+      "ctaLabelEn": "Join Eitaa",
+      "badgeFa": "تبلیغ",
+      "badgeEn": "Ad",
+      "imageUrl": "https://raw.githubusercontent.com/ehsanzamani3131990-droid/pomoaram-public/main/remote-content/sponsor-ads/atelieh-noor-banner-1200x300.webp",
+      "targetUrl": "https://eitaa.com/atelieh_online_noor",
+      "accentHex": "#F59E0B",
+      "showOnTimer": true,
+      "showOnOtherTabs": true,
+      "dismissibleOnTimer": true,
+      "stores": [
+        "all"
+      ],
+      "expiresAt": "2027-06-01"
+    }
+  ]
+}

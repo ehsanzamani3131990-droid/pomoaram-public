@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 2,
+  "latestVersionCode": 5,
+  "latestVersionName": "1.2.2",
+  "minSupportedVersionCode": 1,
+  "changelogFa": "نسخه ۱.۲.۰ پومودورو هوشمند: لوگوی جدید و مدرن، رفع کامل بریدگی اعداد تایمر، جشن پارتیکل فقط در پایان تمرکز، بخش آموزش بازشونده با تاریخچه و انگیزش، خوانایی عالی در تم روشن، افکت‌های صوتی دکمه‌ها و لحن فان و خودمونی!",
+  "changelogEn": "v1.2.0 Smart Pomodoro: Brand new icon, unclippable timer digits, focus-only one-shot celebration confetti, expandable Pomodoro Academy, crisp light-theme contrast, UI click/selection SFX, and warm friendly copy!",
+  "storeUrls": {
+    "googlePlay": "https://play.google.com/store/apps/details?id=ir.pomoaram.app",
+    "cafebazaar": "https://cafebazaar.ir/app/ir.pomoaram.app",
+    "myket": "https://myket.ir/app/ir.pomoaram.app"
+  },
+  "banner": {
+    "id": "welcome_v120",
+    "enabled": false,
+    "titleFa": "به پومودورو هوشمند ۱.۲ خوش اومدی!",
+    "titleEn": "Welcome to Smart Pomodoro 1.2!",
+    "bodyFa": "لوگوی جدید، افکت‌های صوتی باحال، آکادمی بازشونده و تم روشن فوق‌العاده خوانا اضافه شد.",
+    "bodyEn": "Enjoy the new icon, UI click SFX, expandable Academy, and crisp light theme.",
+    "ctaLabelFa": "",
+    "ctaLabelEn": "",
+    "ctaUrl": ""
+  },
+  "featureFlags": {
+    "celebrationParticlesEnabled": true,
+    "dailyCheckInCoins": 10,
+    "dailyCheckInXp": 15,
+    "promoBadgeFa": "نسخه هوشمند",
+    "promoBadgeEn": "Smart Edition"
+  },
+  "aboutExtraFa": "پومودورو هوشمند با عشق و دقت ساخته شده تا رفیق روزمره تو برای تمرکز عمیق، درس خوندن و پیش بردن کارهای بزرگ باشه.",
+  "aboutExtraEn": "Smart Pomodoro is crafted to be your lightweight, distraction-free, modern focus companion worldwide.",
+  "themes": [
+    {
+      "id": "royal_obsidian_gold",
+      "nameFa": "رویال آبسیدین و طلایی (لاکچری)",
+      "nameEn": "Royal Obsidian & Gold (Luxury)",
+      "isDark": true,
+      "coinCost": 0,
+      "backgroundHex": "#07080D",
+      "surfaceHex": "#12141F",
+      "primaryHex": "#F0C04A",
+      "secondaryHex": "#38BDF8",
+      "onSurfaceHex": "#FAF5E4",
+      "focusAccentHex": "#F5C542",
+      "shortBreakAccentHex": "#38BDF8",
+      "longBreakAccentHex": "#C084FC",
+      "isLuxuryAnimated": true,
+      "animationStyle": "luxury_gold"
+    },
+    {
+      "id": "amoled_emerald",
+      "nameFa": "شب زمردی (AMOLED)",
+      "nameEn": "AMOLED Emerald",
+      "isDark": true,
+      "coinCost": 0,
+      "backgroundHex": "#000000",
+      "surfaceHex": "#101614",
+      "primaryHex": "#34D399",
+      "secondaryHex": "#38BDF8",
+      "onSurfaceHex": "#F3F4F6",
+      "focusAccentHex": "#34D399",
+      "shortBreakAccentHex": "#38BDF8",
+      "longBreakAccentHex": "#A78BFA",
+      "isLuxuryAnimated": false,
+      "animationStyle": "standard"
+    },
+    {
+      "id": "warm_paper",
+      "nameFa": "کاغذ گرم (روشن)",
+      "nameEn": "Warm Paper (Light)",
+      "isDark": false,
+      "coinCost": 0,
+      "backgroundHex": "#FAF7F2",
+      "surfaceHex": "#FFFFFF",
+      "primaryHex": "#C2410C",
+      "secondaryHex": "#0369A1",
+      "onSurfaceHex": "#1F2937",
+      "focusAccentHex": "#C2410C",
+      "shortBreakAccentHex": "#0369A1",
+      "longBreakAccentHex": "#7E22CE",
+      "isLuxuryAnimated": false,
+      "animationStyle": "standard"
+    },
+    {
+      "id": "aurora_velvet_luxe",
+      "nameFa": "مخمل شفق (لاکچری انیمیشنی)",
+      "nameEn": "Aurora Velvet Luxe (Animated)",
+      "isDark": true,
+      "coinCost": 90,
+      "backgroundHex": "#060913",
+      "surfaceHex": "#111827",
+      "primaryHex": "#2DD4BF",
+      "secondaryHex": "#F472B6",
+      "onSurfaceHex": "#F8FAFC",
+      "focusAccentHex": "#2DD4BF",
+      "shortBreakAccentHex": "#60A5FA",
+      "longBreakAccentHex": "#F472B6",
+      "isLuxuryAnimated": true,
+      "animationStyle": "aurora_luxe"
+    },
+    {
+      "id": "shiraz_sunset",
+      "nameFa": "غروب شیراز",
+      "nameEn": "Shiraz Sunset",
+      "isDark": true,
+      "coinCost": 60,
+      "backgroundHex": "#140D12",
+      "surfaceHex": "#22161E",
+      "primaryHex": "#FB7185",
+      "secondaryHex": "#38BDF8",
+      "onSurfaceHex": "#FDF2F8",
+      "focusAccentHex": "#FB7185",
+      "shortBreakAccentHex": "#38BDF8",
+      "longBreakAccentHex": "#FDBA74",
+      "isLuxuryAnimated": false,
+      "animationStyle": "standard"
+    },
+    {
+      "id": "deep_caspian",
+      "nameFa": "خزر عمیق",
+      "nameEn": "Deep Caspian",
+      "isDark": true,
+      "coinCost": 80,
+      "backgroundHex": "#08121E",
+      "surfaceHex": "#102033",
+      "primaryHex": "#38BDF8",
+      "secondaryHex": "#34D399",
+      "onSurfaceHex": "#F0F9FF",
+      "focusAccentHex": "#38BDF8",
+      "shortBreakAccentHex": "#34D399",
+      "longBreakAccentHex": "#A78BFA",
+      "isLuxuryAnimated": false,
+      "animationStyle": "standard"
+    }
+  ],
+  "remoteChallenges": [
+    {
+      "id": "remote_sprint_4",
+      "titleFa": "اسپرینت طلایی هفته",
+      "titleEn": "Weekly Golden Sprint",
+      "descriptionFa": "۴ جلسه تمرکز مشتی توی این هفته ثبت کن",
+      "descriptionEn": "Complete 4 full focus sessions this week",
+      "targetValue": 4,
+      "rewardCoins": 35,
+      "metricType": "SESSIONS_COUNT"
+    }
+  ],
+  "guideTips": [
+    {
+      "id": "tip_2min_rule",
+      "iconName": "bolt",
+      "titleFa": "قانون ۲ دقیقه برای شکست دادن تنبلی",
+      "titleEn": "The 2-Minute Rule to Beat Procrastination",
+      "bodyFa": "حوصله شروع نداری؟ فقط تایمر رو بزن و به خودت قول بده تنها ۲ دقیقه کار کنی؛ توی ۹۰٪ مواقع وقتی راه بیفتی، تا آخر ۲۵ دقیقه با انرژی ادامه می‌دی!",
+      "bodyEn": "Struggling to start? Hit Start and promise yourself just 2 minutes—most of the time momentum carries you through the entire 25-minute block."
+    },
+    {
+      "id": "tip_break_no_scroll",
+      "iconName": "coffee",
+      "titleFa": "توی استراحت ۵ دقیقه‌ای سراغ اکسپلور نرو!",
+      "titleEn": "Avoid Doomscrolling During 5-Minute Breaks",
+      "bodyFa": "اسکرول کردن گوشی مغزت رو خسته‌تر می‌کنه. به جاش یه لیوان آب بخور، یه نفس عمیق بکش و چند تا حرکت کششی ساده انجام بده تا شارژ برگردی.",
+      "bodyEn": "Scrolling drains mental energy instead of restoring it. Hydrate, look away from screens, or stretch lightly."
+    }
+  ],
+  "quotes": [
+    "دمت گرم! هر ۲۵ دقیقه تمرکز عمیق یعنی یه قدم بزرگ به سمت اهدافت.",
+    "سخت‌ترین بخشش همون زدن دکمه شروعه، بقیه‌ش دیگه روی غلطکه!",
+    "کیفیت همین ۲۵ دقیقه از ساعت‌ها پشت میز نشستنِ با حواس‌پرتی بهتره.",
+    "استراحت کوتاه یعنی شارژ مجدد مغزت، نه وقت تلف کردن!",
+    "قدم‌های کوچیک اما پیوسته، کوه‌ها رو جابه‌جا می‌کنن."
+  ],
+  "quotesEn": [
+    "Every 25 minutes of deep focus builds the future you want.",
+    "Starting is the hardest part — keeping the momentum is yours!",
+    "Deep focus beats hours of distracted busywork.",
+    "Short breaks recharge your brain so you return sharper.",
+    "Small consistent steps move mountains."
+  ]
+}
